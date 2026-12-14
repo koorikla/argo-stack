@@ -4,5 +4,5 @@ description: A umbrella chart for kargo
 version: 0.1.0
 dependencies:
   - name: kargo
-    version: "1.*.*"
+    version: 1.13.0-rc.6.*.*
     repository: "oci://ghcr.io/akuity/kargo-charts"
